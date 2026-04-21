@@ -1,0 +1,35 @@
+# Format:
+# station_a|station_b|travel_time_min
+Central Station|Old Town|4
+Central Station|River Port|6
+Central Station|University|5
+Central Station|Museum Quarter|3
+Old Town|City Hall|3
+Old Town|Market Square|4
+Old Town|Harbor East|9
+City Hall|Business Center|5
+City Hall|Museum Quarter|4
+Market Square|Business Center|6
+Market Square|Library|5
+University|Tech Park|4
+University|Airport|12
+University|Library|3
+Tech Park|Airport|7
+Tech Park|Innovation Hub|4
+Business Center|River Port|5
+River Port|Stadium|8
+River Port|Harbor East|4
+Business Center|Stadium|6
+Stadium|Green District|5
+Green District|Airport|10
+Market Square|Green District|7
+Green District|South Station|6
+South Station|Airport|9
+South Station|Innovation Hub|7
+Innovation Hub|Airport|6
+Innovation Hub|Tech Park|4
+Museum Quarter|Library|4
+Museum Quarter|Business Center|7
+Library|Innovation Hub|8
+Harbor East|South Station|11
+Harbor East|River Port|4
